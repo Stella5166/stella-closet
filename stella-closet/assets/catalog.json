@@ -1,0 +1,782 @@
+[
+ {
+  "id": 0,
+  "name": "蓝色玫瑰吊带裙",
+  "en": "Blue rose slip dress",
+  "slot": "D",
+  "size": "M",
+  "tone": [
+   250,
+   43,
+   55
+  ],
+  "review": false
+ },
+ {
+  "id": 1,
+  "name": "大红斜肩褶皱上衣",
+  "en": "Red ruched one-shoulder top",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   351,
+   44,
+   152
+  ],
+  "review": false
+ },
+ {
+  "id": 2,
+  "name": "黑色交叉针织背心",
+  "en": "Black crossover knit tank",
+  "slot": "T",
+  "size": "S",
+  "tone": [
+   0,
+   21,
+   0
+  ],
+  "review": false
+ },
+ {
+  "id": 3,
+  "name": "暗红短袖扭结露背上衣",
+  "en": "Dark red short-sleeve twist-back top",
+  "slot": "T",
+  "size": "M",
+  "tone": [
+   347,
+   35,
+   133
+  ],
+  "review": false
+ },
+ {
+  "id": 6,
+  "name": "黑色绑带收腰裙",
+  "en": "Black tie-waist dress",
+  "slot": "D",
+  "size": "M",
+  "tone": [
+   0,
+   23,
+   0
+  ],
+  "review": false
+ },
+ {
+  "id": 7,
+  "name": "藏青翻领短上衣（打结）",
+  "en": "Navy tie-front polo crop top",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   229,
+   27,
+   21
+  ],
+  "review": false
+ },
+ {
+  "id": 8,
+  "name": "粉色波点挂脖上衣",
+  "en": "Pink polka-dot halter top",
+  "slot": "T",
+  "size": "S",
+  "tone": [
+   342,
+   70,
+   34
+  ],
+  "review": false
+ },
+ {
+  "id": 9,
+  "name": "粉色安全裤半裙",
+  "en": "Pink skort",
+  "slot": "B",
+  "size": "M",
+  "tone": [
+   351,
+   78,
+   48
+  ],
+  "review": false
+ },
+ {
+  "id": 10,
+  "name": "咖色翻领上衣（打结）",
+  "en": "Brown tie-front polo top",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   8,
+   28,
+   37
+  ],
+  "review": false
+ },
+ {
+  "id": 11,
+  "name": "酒红带胸垫吊带",
+  "en": "Burgundy padded camisole",
+  "slot": "T",
+  "size": "S",
+  "tone": [
+   354,
+   36,
+   85
+  ],
+  "review": false
+ },
+ {
+  "id": 15,
+  "name": "酒红短开衫",
+  "en": "Burgundy cropped cardigan",
+  "slot": "outer",
+  "size": "M",
+  "tone": [
+   347,
+   20,
+   76
+  ],
+  "review": false
+ },
+ {
+  "id": 16,
+  "name": "粉色翻领上衣（打结）",
+  "en": "Pink tie-front polo",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   345,
+   58,
+   94
+  ],
+  "review": false
+ },
+ {
+  "id": 18,
+  "name": "藏青常规版长裙",
+  "en": "Navy maxi dress (regular)",
+  "slot": "D",
+  "size": "M",
+  "tone": [
+   235,
+   26,
+   26
+  ],
+  "review": false
+ },
+ {
+  "id": 21,
+  "name": "红紫渐变斜腰长裙",
+  "en": "Sunset asymmetric maxi skirt",
+  "slot": "B",
+  "size": "M",
+  "tone": [
+   344,
+   31,
+   81
+  ],
+  "review": false
+ },
+ {
+  "id": 23,
+  "name": "浅花灰翻边短裤",
+  "en": "Heather gray cuffed shorts",
+  "slot": "B",
+  "size": "S",
+  "tone": [
+   264,
+   74,
+   5
+  ],
+  "review": false
+ },
+ {
+  "id": 26,
+  "name": "灰色小个子连衣裙",
+  "en": "Gray petite dress",
+  "slot": "D",
+  "size": "S",
+  "tone": [
+   250,
+   67,
+   6
+  ],
+  "review": false
+ },
+ {
+  "id": 27,
+  "name": "红色宽肩带芭蕾伞裙",
+  "en": "Red wide-strap skater dress",
+  "slot": "D",
+  "size": "M",
+  "tone": [
+   353,
+   38,
+   148
+  ],
+  "review": false
+ },
+ {
+  "id": 28,
+  "name": "红色高腰短裙",
+  "en": "Red high-waisted mini skirt",
+  "slot": "B",
+  "size": "L",
+  "tone": [
+   352,
+   32,
+   116
+  ],
+  "review": false
+ },
+ {
+  "id": 29,
+  "name": "游鲤繁花立领盘扣上衣",
+  "en": "Koi and blossom Mandarin collar top",
+  "slot": "T",
+  "size": "S",
+  "tone": [
+   352,
+   40,
+   8
+  ],
+  "review": false
+ },
+ {
+  "id": 30,
+  "name": "黑色修身长裤",
+  "en": "Slim black pants",
+  "slot": "B",
+  "size": "M",
+  "tone": [
+   0,
+   25,
+   1
+  ],
+  "review": true
+ },
+ {
+  "id": 31,
+  "name": "酒红缎面长裙",
+  "en": "Burgundy satin maxi skirt",
+  "slot": "B",
+  "size": "L",
+  "tone": [
+   352,
+   32,
+   74
+  ],
+  "review": true
+ },
+ {
+  "id": 32,
+  "name": "酒红高领无袖连衣裙",
+  "en": "Sleeveless burgundy high-neck dress",
+  "slot": "D",
+  "size": "S",
+  "tone": [
+   348,
+   33,
+   86
+  ],
+  "review": false
+ },
+ {
+  "id": 33,
+  "name": "黑色拖地喇叭裤",
+  "en": "Black flared trousers",
+  "slot": "B",
+  "size": "M",
+  "tone": [
+   0,
+   19,
+   0
+  ],
+  "review": false
+ },
+ {
+  "id": 34,
+  "name": "红色单肩镂空长裙",
+  "en": "Red one-shoulder cutout maxi dress",
+  "slot": "D",
+  "size": "L",
+  "tone": [
+   354,
+   42,
+   158
+  ],
+  "review": true
+ },
+ {
+  "id": 35,
+  "name": "车厘子红工字背瑜伽背心",
+  "en": "Cherry red racerback yoga tank",
+  "slot": "T",
+  "size": "S",
+  "tone": [
+   350,
+   33,
+   60
+  ],
+  "review": false
+ },
+ {
+  "id": 36,
+  "name": "车厘子红微喇瑜伽长裤",
+  "en": "Cherry red bootcut yoga pants",
+  "slot": "B",
+  "size": "M",
+  "tone": [
+   351,
+   31,
+   59
+  ],
+  "review": false
+ },
+ {
+  "id": 37,
+  "name": "金色手镯",
+  "en": "Gold bangles",
+  "slot": "W",
+  "size": "L",
+  "tone": [
+   36,
+   55,
+   97
+  ],
+  "review": false
+ },
+ {
+  "id": 38,
+  "name": "黑色运动手表",
+  "en": "Black sports watch",
+  "slot": "W",
+  "size": "S",
+  "tone": [
+   0,
+   17,
+   1
+  ],
+  "review": false
+ },
+ {
+  "id": 40,
+  "name": "暗粉玫瑰金丝薄纱上衣",
+  "en": "Dusty rose metallic mesh top",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   3,
+   63,
+   46
+  ],
+  "review": false
+ },
+ {
+  "id": 41,
+  "name": "蓝色交叉腰微喇牛仔裤",
+  "en": "Blue crossover-waist bootcut jeans",
+  "slot": "B",
+  "size": "S",
+  "tone": [
+   214,
+   42,
+   55
+  ],
+  "review": false
+ },
+ {
+  "id": 42,
+  "name": "肉桂粉短开衫",
+  "en": "Cinnamon pink cropped cardigan",
+  "slot": "outer",
+  "size": "M",
+  "tone": [
+   8,
+   64,
+   61
+  ],
+  "review": false
+ },
+ {
+  "id": 43,
+  "name": "粉色包身针织连衣裙",
+  "en": "Fitted pink rib-knit dress",
+  "slot": "D",
+  "size": "L",
+  "tone": [
+   352,
+   68,
+   74
+  ],
+  "review": false
+ },
+ {
+  "id": 44,
+  "name": "深酒红百褶短裙",
+  "en": "Burgundy pleated mini skirt",
+  "slot": "B",
+  "size": "S",
+  "tone": [
+   351,
+   19,
+   72
+  ],
+  "review": false
+ },
+ {
+  "id": 45,
+  "name": "曜石黑皮感缎面长裤",
+  "en": "Obsidian leather-look satin trousers",
+  "slot": "B",
+  "size": "M",
+  "tone": [
+   60,
+   14,
+   1
+  ],
+  "review": false
+ },
+ {
+  "id": 46,
+  "name": "深紫色无袖短上衣",
+  "en": "Deep plum sleeveless crop top",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   330,
+   15,
+   24
+  ],
+  "review": false
+ },
+ {
+  "id": 47,
+  "name": "黑色无袖短上衣",
+  "en": "Black sleeveless crop top",
+  "slot": "T",
+  "size": "S",
+  "tone": [
+   240,
+   10,
+   1
+  ],
+  "review": false
+ },
+ {
+  "id": 48,
+  "name": "深蓝牛仔裤",
+  "en": "Indigo jeans",
+  "slot": "B",
+  "size": "M",
+  "tone": [
+   226,
+   28,
+   13
+  ],
+  "review": false
+ },
+ {
+  "id": 49,
+  "name": "酒红法式满钻挂脖长裙",
+  "en": "Burgundy all-over crystal halter gown",
+  "slot": "D",
+  "size": "L",
+  "tone": [
+   348,
+   18,
+   40
+  ],
+  "review": false
+ },
+ {
+  "id": 50,
+  "name": "黑色玫瑰刺绣网纱短裙",
+  "en": "Black mesh rose mini dress",
+  "slot": "D",
+  "size": "S",
+  "tone": [
+   5,
+   27,
+   37
+  ],
+  "review": false
+ },
+ {
+  "id": 51,
+  "name": "原牛 V 腰微喇牛仔裤",
+  "en": "Raw denim V-waist flares",
+  "slot": "B",
+  "size": "M",
+  "tone": [
+   223,
+   22,
+   7
+  ],
+  "review": false
+ },
+ {
+  "id": 52,
+  "name": "粉紫色吊带背心",
+  "en": "Lilac pink cami",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   334,
+   59,
+   34
+  ],
+  "review": false
+ },
+ {
+  "id": 53,
+  "name": "正红色短袖上衣",
+  "en": "Red scoop-neck tee",
+  "slot": "T",
+  "size": "S",
+  "tone": [
+   354,
+   39,
+   134
+  ],
+  "review": false
+ },
+ {
+  "id": 54,
+  "name": "自由旅者黑色阔腿套装",
+  "en": "Free Traveler wide-leg look",
+  "slot": "D",
+  "size": "M",
+  "tone": [
+   0,
+   23,
+   0
+  ],
+  "review": false
+ },
+ {
+  "id": 55,
+  "name": "正红色抹胸",
+  "en": "Red tube top",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   352,
+   38,
+   139
+  ],
+  "review": false
+ },
+ {
+  "id": 56,
+  "name": "黑色抹胸",
+  "en": "Black tube top",
+  "slot": "T",
+  "size": "S",
+  "tone": [
+   240,
+   17,
+   3
+  ],
+  "review": false
+ },
+ {
+  "id": 57,
+  "name": "白色交叉挂脖短上衣",
+  "en": "White crossover halter crop top",
+  "slot": "T",
+  "size": "M",
+  "tone": [
+   0,
+   86,
+   1
+  ],
+  "review": false
+ },
+ {
+  "id": 58,
+  "name": "红紫渐变扭绳泳衣上装",
+  "en": "Sunset rope-strap swim top",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   346,
+   39,
+   89
+  ],
+  "review": false
+ },
+ {
+  "id": 59,
+  "name": "摩卡棕修身腰带短袖",
+  "en": "Fitted belted mocha tee",
+  "slot": "T",
+  "size": "S",
+  "tone": [
+   14,
+   39,
+   46
+  ],
+  "review": false
+ },
+ {
+  "id": 60,
+  "name": "白灰色高腰长裤",
+  "en": "Pearl grey trousers",
+  "slot": "B",
+  "size": "M",
+  "tone": [
+   30,
+   85,
+   10
+  ],
+  "review": false
+ },
+ {
+  "id": 61,
+  "name": "黑色蕾丝边披肩",
+  "en": "Black lace-trim shrug",
+  "slot": "outer",
+  "size": "L",
+  "tone": [
+   40,
+   35,
+   3
+  ],
+  "review": false
+ },
+ {
+  "id": 62,
+  "name": "黑色醋酸缎面长裙",
+  "en": "Black acetate satin maxi skirt",
+  "slot": "B",
+  "size": "S",
+  "tone": [
+   300,
+   22,
+   1
+  ],
+  "review": false
+ },
+ {
+  "id": 63,
+  "name": "白色鱼骨吊带上衣",
+  "en": "White corset cami",
+  "slot": "T",
+  "size": "M",
+  "tone": [
+   24,
+   86,
+   5
+  ],
+  "review": false
+ },
+ {
+  "id": 64,
+  "name": "酒红色拉链连帽外套",
+  "en": "Wine zip hoodie",
+  "slot": "outer",
+  "size": "L",
+  "tone": [
+   351,
+   30,
+   70
+  ],
+  "review": false
+ },
+ {
+  "id": 65,
+  "name": "孔雀蓝吊带长裙",
+  "en": "Peacock blue maxi dress",
+  "slot": "D",
+  "size": "S",
+  "tone": [
+   197,
+   29,
+   74
+  ],
+  "review": false
+ },
+ {
+  "id": 66,
+  "name": "酒红色圆领微摆长裙",
+  "en": "Wine crew-neck maxi dress",
+  "slot": "D",
+  "size": "M",
+  "tone": [
+   345,
+   20,
+   83
+  ],
+  "review": false
+ },
+ {
+  "id": 67,
+  "name": "孔雀蓝短开衫",
+  "en": "Peacock blue cardigan",
+  "slot": "outer",
+  "size": "L",
+  "tone": [
+   201,
+   25,
+   58
+  ],
+  "review": false
+ },
+ {
+  "id": 68,
+  "name": "热烈红短开衫",
+  "en": "Scarlet cardigan",
+  "slot": "outer",
+  "size": "S",
+  "tone": [
+   354,
+   42,
+   150
+  ],
+  "review": false
+ },
+ {
+  "id": 69,
+  "name": "黑色修身腰带短袖",
+  "en": "Black belted tee",
+  "slot": "T",
+  "size": "M",
+  "tone": [
+   230,
+   12,
+   2
+  ],
+  "review": false
+ },
+ {
+  "id": 70,
+  "name": "粉色一字肩针织衫",
+  "en": "Pink off-shoulder knit top",
+  "slot": "T",
+  "size": "L",
+  "tone": [
+   342,
+   84,
+   26
+  ],
+  "review": false
+ },
+ {
+  "id": 71,
+  "name": "白色一字肩连衣裙",
+  "en": "White off-shoulder midi dress",
+  "slot": "D",
+  "size": "S",
+  "tone": [
+   215,
+   92,
+   3
+  ],
+  "review": false
+ }
+]

@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+private/
+*.zip
+*.html
+!docs/index.html
+!stella-closet/assets/body.html

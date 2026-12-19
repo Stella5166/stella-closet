@@ -18,7 +18,7 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
     file=Path('docs/index.html')
     for width in (320,390,820,1366):
         p=page(file,width)
-        assert p.locator('.pick').count()==57
+        assert p.locator('.pick').count()==58
         p.locator('#stage .angles button').nth(1).tap()
         assert p.evaluate('view===1')
         p.locator('#stage .angles button').nth(2).tap()
@@ -67,7 +67,7 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
     d.value.save_as(result)
     q=page(result)
     assert q.title()=='My test closet' and q.evaluate('customViews().length===3&&look.includes(72)&&items[72][0]==="Test shirt"&&db.sets.length===0')
-    assert ev('async()=>{for(const item of config.pieces){const i=new Image();i.src="data:image/webp;base64,"+item.picture;await i.decode();look=[item.id];for(view of [0,1,2])if(!picture(view).includes("image"))return false}return true}')
+    assert ev('async()=>{for(const item of config.pieces){const i=new Image();i.src=productURL(item.id);await i.decode();look=[item.id];for(view of [0,1,2])if(!picture(view).includes("image"))return false}return true}')
     path=Path(tmp)
     (path/'base.png').write_bytes(Path('stella-closet/assets/studio.png').read_bytes())
     import base64
@@ -78,5 +78,5 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
     x=page(path/'test.html')
     assert x.evaluate('!english&&hasViews()&&[0,1,2].every(v=>picture(v).includes("data-layer"))')
     assert not errors,errors
-    print("Calendar, save, spin, games, filters, language, upload, standalone export, 60 images and layered pack passed.")
+    print("Calendar, save, spin, games, filters, language, upload, standalone export, 61 images and layered pack passed.")
     b.close()

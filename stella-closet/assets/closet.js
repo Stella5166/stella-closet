@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s),dlg=$('dialog'),grid=$('#grid'),search=$('#search'),stage=$('#stage')
 const paths={heart:'M12 21 3 12C-2 5 7 0 12 6C17 0 26 5 21 12Z',save:'M5 3H19V21L12 16L5 21Z',check:'M4 12l5 5L20 6',expand:'M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15',find:'M18 10A8 8 0 1 1 2 10A8 8 0 1 1 18 10M16 16L22 22',closet:'M10 6a2 2 0 1 1 2 2V10L2 17V19H22V17L12 10',calendar:'M3 5H21V21H3ZM3 10H21M8 3V7M16 3V7M8 15L11 18L16 13',info:'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M12 11V17M12 7V7.4',filter:'M3 7H9M13 7H21M3 17H14M18 17H21M9 7a2 2 0 1 0 4 0a2 2 0 1 0-4 0M14 17a2 2 0 1 0 4 0a2 2 0 1 0-4 0',next:'M9 5L16 12L9 19',x:'M5 5L19 19M5 19L19 5'}
-const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>',img=i=>'<img alt="'+items[i][0]+'" src="data:image/webp;base64,'+pics[i]+'">',btn=(k,title,act,c='')=>'<button class="'+c+'" aria-label="'+title+'" title="'+title+'" onclick="'+act+'">'+icon(k)+'</button>'
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>',img=i=>'<img alt="'+items[i][0]+'" src="'+productURL(i)+'">',btn=(k,title,act,c='')=>'<button class="'+c+'" aria-label="'+title+'" title="'+title+'" onclick="'+act+'">'+icon(k)+'</button>'
 let tab=0,cat=0,fav=false,size='',crop=matchMedia('(max-width:760px)').matches?1:0,timer
 let today=new Date().toLocaleDateString('sv-SE');const key='closet-v1:'+config.id
 let db=JSON.parse(safeRead(key)||'null')||{likes:[],sets:[],days:{}},look=[...config.start],view=0
@@ -18,7 +18,7 @@ function info(i){
  if(i===undefined){modal('当前搭配',look.map(j=>'<button class="day" onclick="info('+j+')">'+img(j)+items[j][0]+'　'+items[j][2]+icon('next')+'</button>').join(''));return}
  let [name,c,z,by,note]=items[i]
  if(accessory(i)){modal(name,img(i).replace('<img','<img class=detail')+'<p>搭配预览</p><button class=primary onclick="dlg.close();pick('+i+')">'+(look.includes(i)?'脱下':'穿上')+'</button>');return}
- modal(name,img(i).replace('<img','<img class=detail')+'<b>'+by+' · '+z+'</b><p>'+note+'</p><div class=row><a download="'+name+'.webp" href="data:image/webp;base64,'+pics[i]+'">下载单品图</a></div><button class=primary onclick="dlg.close();pick('+i+')">'+(look.includes(i)?'脱下':'穿上')+'</button>')
+ modal(name,img(i).replace('<img','<img class=detail')+'<b>'+by+' · '+z+'</b><p>'+note+'</p><div class=row><a download="'+name+'.'+(catalog[i].mime||'webp')+'" href="'+productURL(i)+'">下载单品图</a></div><button class=primary onclick="dlg.close();pick('+i+')">'+(look.includes(i)?'脱下':'穿上')+'</button>')
 }
 function filterSize(){modal('筛选尺码','<select aria-label="尺码" id=z>'+['','XS','S','M','L','XL','均码'].map(z=>'<option value="'+z+'" '+(size===z?'selected':'')+'>'+(z||'全部尺码')+'</option>').join('')+'</select><button class=primary onclick="applySize()">应用</button>')}
 function applySize(){size=$('#z').value;dlg.close();render(true)}
@@ -130,7 +130,7 @@ function fitted(v,svg,baseImage=windowBase){
  const head='<svg width="410" height="174" overflow="hidden"><image href="'+baseImage+'" width="1536" height="1024" x="'+(205-centers[v])+'"/></svg>'
  return svg.replace('<svg width="410"',filter+'<g filter="url(#'+id+')"><svg width="410"').replace(/<\/svg>$/,'</g>'+head+'</svg>')
 }
-const picture=v=>customViews()?customView(v):sample()?studioView(v):hasViews()?fitted(v,plainFigure(v)):board()
+const picture=v=>customViews()?customView(v):aiSheet()?aiView(v):sample()?studioView(v):hasViews()?fitted(v,plainFigure(v)):board()
 function fitOptions(){
  return '<div class="fitOptions">'+['原版','标准','更明显'].map((name,i)=>'<button aria-pressed="'+(fitStrength()===i)+'" onclick="db.fit='+i+';persist();dlg.close();render()">'+name+'</button>').join('')+'</div>'
 }
@@ -138,7 +138,7 @@ function fitOptions(){
 const order=i=>outer(i)?3:items[i][1]==='T'?2:1
 function jewels(v){
  return look.filter(i=>accessory(i)).map(i=>{
-  const photo=(x,y,w,h,angle=0)=>'<image data-accessory="'+i+'" transform="translate('+x+' '+y+') rotate('+angle+')" width="'+w+'" height="'+h+'" x="'+(-w/2)+'" y="'+(-h/2)+'" preserveAspectRatio="none" href="data:image/webp;base64,'+pics[i]+'"/>'
+  const photo=(x,y,w,h,angle=0)=>'<image data-accessory="'+i+'" transform="translate('+x+' '+y+') rotate('+angle+')" width="'+w+'" height="'+h+'" x="'+(-w/2)+'" y="'+(-h/2)+'" preserveAspectRatio="none" href="'+productURL(i)+'"/>'
   const [x,y,angle]=[[332,498,-4],[229,499,-6],[78,498,5]][v]
   return photo(x,y,v===1?37:28,i===38?23:11,angle)
  }).join('')
@@ -205,7 +205,7 @@ function render(reset=false){
  $('nav').innerHTML=['衣橱','我的搭配','日历'].map((t,i)=>'<button class="'+(i===tab?'active':'')+'" onclick="showTab('+i+')">'+icon(['closet','save','calendar'][i])+t+'</button>').join('')
  if(tab===3){review();return}
  let list=items.map((_,i)=>i).filter(i=>items[i]&&owned(i)&&(cat===4?accessory(i):(!cat?true:items[i][1]===' TBD'[cat]))&&(!fav||db.likes.includes(i))&&items[i][2].startsWith(size)&&matchesItem(i,search.value))
- const rank=i=>i>=72?i+100:[70,71,33,40,15,42,41,16,44,47,46,45,43,48,29,50,49,56,55,54,53,52,51,57,66,68,67,65,64,63,62,61,60,21,58,32,59,69].indexOf(i)
+ const rank=i=>i>=72?i+100:i===4?100:[70,71,33,40,15,42,41,16,44,47,46,45,43,48,29,50,49,56,55,54,53,52,51,57,66,68,67,65,64,63,62,61,60,21,58,32,59,69].indexOf(i)
  list.sort((a,b)=>rank(b)-rank(a))
  let days=Object.keys(db.days).sort().reverse()
  $('h1').innerHTML=['我的衣橱','我的搭配','穿搭日历'][tab]+'<small>'+[list.length,db.sets.length,days.length][tab]+'</small>'
@@ -341,7 +341,7 @@ pick=i=>{
  if(!r||off||!r.width||matchMedia('(pointer:coarse)').matches)return
  document.querySelectorAll('.flight').forEach(n=>n.remove())
  let ghost=document.createElement('img'),s=stage.getBoundingClientRect()
- ghost.src='data:image/webp;base64,'+pics[i];ghost.className='flight'
+ ghost.src=productURL(i);ghost.className='flight'
  ghost.style.cssText='position:fixed;pointer-events:none;z-index:15;object-fit:contain;width:74px;height:84px;left:'+(r.x+r.width/2-37)+'px;top:'+(r.y+r.height/2-42)+'px;mix-blend-mode:multiply'
  document.body.append(ghost)
  let dx=s.x+s.width/2-r.x-r.width/2,dy=s.y+s.height*({B:.63,T:.31,D:.48}[items[i][1]])-r.y-r.height/2
@@ -817,7 +817,12 @@ menu=()=>{
  field.id='closetTitle';field.maxLength=48;field.value=config.title
  field.setAttribute('aria-label',say('衣橱名称','Closet name'))
  $('#body').prepend(field)
+ const actions=document.createElement('div')
+ actions.className='tryActions'
+ actions.innerHTML='<button class="primary" onclick="tryStudio()">'+say('AI 试穿','AI try-on')+'</button>'+(config.sheets?.[4]?'<button onclick="trySet([4]);rotateTo(0)">'+say('男士示例','Men’s demo')+'</button>':'')
+ $('#body').prepend(actions)
  const dl=$('#body [onclick="downloadCloset()"]');field.after(dl);dl.style.color='#7a1c2e'
 }
 profile.onclick=menu
+if(new URLSearchParams(location.search).get('model')==='man'&&config.sheets?.[4])look=[4]
 render()

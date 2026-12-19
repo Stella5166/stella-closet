@@ -1,4 +1,4 @@
 interface:
   display_name: "Stella Closet"
-  short_description: "Build a bilingual virtual closet and styling games"
-  default_prompt: "Use $stella-closet to create my own offline closet with outfit planning and styling games."
+  short_description: "Generate three-view try-ons and an offline wardrobe"
+  default_prompt: "Use $stella-closet to generate front, side and back views from my photo and product images and build my offline wardrobe."

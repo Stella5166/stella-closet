@@ -15,12 +15,12 @@ function install(p){
 config.pieces.forEach(install)
 const sample=()=>config.sheet&&look.length===3&&[63,33,67].every(i=>look.includes(i))
 const studioView=v=>`<svg class="figure studioView" role="img" aria-label="${angles[v]}" viewBox="0 0 410 1024"><image x="${205-[322,764,1209][v]}" width="1536" height="1024" href="data:image/png;base64,${config.sheet}"/></svg>`
-const hasViews=()=>!!customViews()||sample()||!!windowBase&&look.every(i=>accessory(i)||assets[i]?.length===3)
+const hasViews=()=>!!aiSheet()||!!customViews()||sample()||!!windowBase&&look.every(i=>accessory(i)||assets[i]?.length===3)
 function board(){
  const outerwear=look.find(outer),upper=look.find(i=>items[i][1]==='T'&&!outer(i))
  const lower=look.find(i=>items[i][1]==='B'),dress=look.find(i=>items[i][1]==='D')
  const accessoryId=look.find(accessory)
- const layer=(i,x,y,w,h)=>i==null?'':`<image data-layer="${i}" x="${x}" y="${y}" width="${w}" height="${h}" href="data:image/webp;base64,${pics[i]}"/>`
+ const layer=(i,x,y,w,h)=>i==null?'':`<image data-layer="${i}" x="${x}" y="${y}" width="${w}" height="${h}" href="${productURL(i)}"/>`
  const set=look.length>1
  const content=layer(dress,outerwear!=null?246:72,62,outerwear!=null?286:396,766)+layer(lower,84,upper==null?102:338,372,upper==null?668:506)+layer(upper,outerwear!=null?260:80,set?50:172,outerwear!=null?260:380,set?290:514)+layer(outerwear,set?4:76,set?40:165,set?240:388,set?292:490)+layer(accessoryId,365,420,144,140)
  return `<svg class="figure board" role="img" aria-label="${names(look)}" viewBox="0 0 540 900"><g>${content||'<text x="270" y="450" text-anchor="middle" font-size="32" fill="#7a1c2e">'+say('选一件试试','Pick a piece')+'</text>'}</g></svg>`

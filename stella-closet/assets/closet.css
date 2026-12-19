@@ -416,3 +416,12 @@ body button,body input,body select{font-family:Inter,"PingFang SC",system-ui,san
 #stage .board{mix-blend-mode:multiply}
 #body .studio{padding:8px}
 #body .studio input{min-width:0}
+.tryActions{display:flex;gap:8px;margin:10px 0}
+.tryActions button{flex:1;border-radius:12px;min-height:44px;background:#f7e9ef;color:#721934}
+.tryActions button.primary{background:var(--stella);color:white}
+#requestAI [hidden]{display:none!important}
+#chosenPieces img{width:23%;height:72px;object-fit:contain}
+#requestAI p{font-size:14px;line-height:1.5;color:#5c5156;margin:2px}
+#requestAI #newProduct{min-width:0;display:grid;gap:8px}
+#requestAI button{min-height:44px}
+#stage .aiView{overflow:hidden;mix-blend-mode:normal}

@@ -1,20 +1,26 @@
 ---
 name: stella-closet
-description: Build or customize a standalone bilingual virtual wardrobe with garment photos, three-view outfit previews, a wear calendar, suggestions and dress-up games. Use for requests to make a personal closet app or recreate the Stella Closet workflow.
+description: Create a bilingual offline wardrobe with AI front, side and back virtual try-on from one person photo and product images. Use for personal styling, male or female model generation, stella-tryon.json requests, outfit planning, and dress-up games.
 ---
 
 # Stella Closet
 
-Resolve the skill directory from this file. Run the bundled Python 3 builder from any directory. It uses the standard library.
+Resolve SKILL_DIR to the directory containing this file. Return a working HTML file. Use zh for Chinese and en for English. Preserve existing closets by building to new filenames.
+
+## When given product images or a try-on request
+
+Run [the photo workflow](references/tryon.md) automatically. Accept one personal photo once plus product images, or a request downloaded from the app. Generate the three angles with the native image tool and package them yourself. Never ask users to write a manifest or photograph themselves wearing each outfit. Reuse their original reference when changing clothes. Offer the stock adult male or a generated adult female if they prefer a sample model. Never substitute a sample silently.
+
+Keep references and personalized outputs private. Explain that unseen details and fit are estimates. If generation is unavailable, disclose that limitation and offer a product board. Never label a board as a generated try-on.
+
+## When asked for an empty starting project or demo
+
+The bundled Python 3 builder creates a working sample wardrobe with games and two demonstration looks.
 
 ```sh
 python3 "$SKILL_DIR/scripts/build.py" --out ./my-closet.html --title "My Closet" --lang en
 ```
 
-Return the actual HTML file. Use zh for Chinese. The default is a working demo with sample sizes. Use a new filename to preserve an existing closet. Never rebuild a customized HTML in place from defaults.
+For custom catalogs, layers or game changes see [architecture](references/architecture.md). Treat purchases as candidates until confirmed, exclude returns and check duplicate colorways. Keep sample sizes separate from real measurements. Explain that they should download the closet before refreshing after adding photos.
 
-For user-supplied assets or game changes, see [the pack and rendering guide](references/architecture.md). A single product shot supports a board. Use three distinct photos of the same outfit for front, side and back. Keep sample inventory separate from claims of ownership. Treat purchases as candidates until confirmed, exclude returns and check for duplicate colorways. Do not infer unseen details, exact fit or measurements.
-
-For nontechnical users, show how to add a garment or attach views in the menu, then download the updated closet before reloading. Embedded photos travel with the HTML file. Keep personal copies out of public repositories.
-
-Test opening the output offline, changing a top, saving, restoring and wearing a look, and locking a spin slot. Test real angle changes where supplied. Report fallback previews and any unverified claims.
+Test offline opening, selecting a garment, saving and restoring a look, and switching angles on generated looks. Report any checks you could not run.

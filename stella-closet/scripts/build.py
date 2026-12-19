@@ -15,7 +15,7 @@ def clean(value):
         raise ValueError("Use plain text without HTML characters")
     return value
 
-def build(args):
+def build(args, generated=None):
     pictures = json.loads(read("pictures.json"))
     pieces = {p["id"]: p for p in json.loads(read("catalog.json"))}
     for i,p in pieces.items():
@@ -54,7 +54,16 @@ def build(args):
         if not isinstance(start,list) or not all(type(i)==int and i in pieces for i in start):
             raise ValueError("Unknown starting piece")
     sheet = encode((ASSETS/"studio.png").read_bytes()) if not args.pack else ""
-    config=dict(sheet=sheet,id=str(uuid.uuid4()) if args.pack or args.title!="Stella Closet" else "studio",
+    sheets={}
+    if not args.pack:
+        pieces[4]=dict(id=4,name="墨绿针织短袖",en="Forest knit polo",slot="T",
+                       size="M",tone=[145,20,40],mime="png",picture=encode((ASSETS/"polo.png").read_bytes()))
+        sheets["4"]=encode((ASSETS/"mens.png").read_bytes())
+    if generated:
+        incoming, custom, start=generated
+        pieces.update({p["id"]:p for p in incoming})
+        sheets.update(custom)
+    config=dict(sheet=sheet,sheets=sheets,id=str(uuid.uuid4()) if generated or args.pack or args.title!="Stella Closet" else "studio",
                 title=clean(args.title),lang=args.lang,start=start,base=base,
                 pieces=list(pieces.values()),strings=json.loads(read("strings.json")))
     logo=encode((ASSETS/"logo.png").read_bytes())
@@ -63,7 +72,7 @@ def build(args):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#7a1c2e">
 <title>'''+config['title']+'</title><link rel="icon" href="data:image/png;base64,'+logo+'"><style>'+read("closet.css").replace("{{INTER}}",encode((ASSETS/"inter.woff2").read_bytes()))+'</style></head><body>'+read("body.html").replace("{{LOGO}}",logo)+'''
-<script id="wardrobe" type="application/json">'''+payload+'</script><script>'+read("studio.js")+read("closet.js")+'</script></body></html>'
+<script id="wardrobe" type="application/json">'''+payload+'</script><script>'+read("studio.js")+read("tryon.js")+read("closet.js")+'</script></body></html>'
     args.out.parent.mkdir(exist_ok=True,parents=True)
     with args.out.open("w" if args.force else "x",encoding="utf8") as f:
         f.write(html)

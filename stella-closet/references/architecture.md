@@ -4,7 +4,9 @@ The builder inlines the template, artwork, translations, font and code. Browser 
 
 ## Personalization
 
-The menu accepts a single garment image or three already dressed photos. Each three-photo set is keyed by sorted item IDs. Tap a different item to return to the board. Export before leaving. A custom pack can also supply transparent garment layers for arbitrary combinations.
+See [single-reference generation](tryon.md) for AI try-on. assets/tryon.js prepares local requests and displays a PNG sheet through three SVG viewports. scripts/tryon.py packages generated sheets by sorted product IDs in config.sheets. Personal product IDs start at 72. The male demo uses ID 4 and ?model=man. Only Codex performs generation.
+
+The menu also accepts a single garment image or three already dressed photos. Each three-photo set is keyed by sorted item IDs. Tap a different item to return to the board. Export before leaving. A custom pack can also supply transparent garment layers for arbitrary combinations.
 
 ```sh
 python3 stella-closet/scripts/build.py --pack private/pack.json --out private/closet.html

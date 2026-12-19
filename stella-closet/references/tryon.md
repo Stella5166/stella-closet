@@ -14,22 +14,22 @@ python3 "$SKILL_DIR/scripts/tryon.py" unpack stella-tryon.json private/session
 
 4. Inspect each output at full size. Check face consistency, shoulders, hands, waist, hems, fabric, occlusion, orientation, scale and clipping at both column boundaries. Regenerate defective sheets from original references. Save each approved PNG unchanged beside plan.json. Never mirror a front view to invent the back.
 
-5. Complete plan.json locally. Add bilingual names to unpacked products and retain their filenames and slots. Use T for tops, B for bottoms, D for dresses and outer for jackets. Product indices start at zero. Use each slot once per look. Dresses replace tops and bottoms. The first look opens by default.
+5. Complete plan.json locally. Add English names to unpacked products and retain their filenames and slots. Use T for tops, B for bottoms, D for dresses and outer for jackets. Product indices start at zero. Use each slot once per look. Dresses replace tops and bottoms. The first look opens by default.
 
 ```json
 {
   "model": "reference",
   "reference": "reference.webp",
   "products": [
-    {"slot":"T","file":"product-0.webp","name":"绿色针织衫","en":"Green knit polo"},
-    {"slot":"B","file":"product-1.webp","name":"黑色长裤","en":"Black trousers"}
+    {"slot":"T","file":"product-0.webp","name":"Green knit polo"},
+    {"slot":"B","file":"product-1.webp","name":"Black trousers"}
   ],
   "looks": [{"products":[0,1],"sheet":"look-1.png"}]
 }
 ```
 
 ```sh
-python3 "$SKILL_DIR/scripts/tryon.py" build private/session/plan.json --out private/closet.html --lang zh --title "My Closet"
+python3 "$SKILL_DIR/scripts/tryon.py" build private/session/plan.json --out private/closet.html --lang en --title "My Closet"
 ```
 
 6. Open the HTML offline and inspect all three controls for each requested look. Return the HTML and identify any inferred details, especially the unseen back. The product photos and generated likeness travel with the file. Never publish it or the request without explicit permission. For follow-ups reuse the private reference and append products and looks to the plan, keeping indices stable. Build a new file. Browser saves and unsupplied combinations do not automatically transfer.

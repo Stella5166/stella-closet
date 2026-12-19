@@ -1,11 +1,11 @@
 ---
 name: stella-closet
-description: Create a bilingual offline wardrobe with AI front, side and back virtual try-on from one person photo and product images. Use for personal styling, male or female model generation, stella-tryon.json requests, outfit planning, and dress-up games.
+description: Create an English offline wardrobe with AI front, side and back virtual try-on from one person photo and product images. Use for personal styling, male or female model generation, stella-tryon.json requests, outfit planning, and dress-up games.
 ---
 
 # Stella Closet
 
-Resolve SKILL_DIR to the directory containing this file. Return a working HTML file. Use zh for Chinese and en for English. Preserve existing closets by building to new filenames.
+Resolve SKILL_DIR to the directory containing this file. Return a working HTML file. Write all app content, garment names, instructions and filenames in English. Preserve proper names. Preserve existing closets by building to new filenames.
 
 ## When given product images or a try-on request
 
@@ -13,7 +13,7 @@ Run [the photo workflow](references/tryon.md) automatically. Accept one personal
 
 Keep references and personalized outputs private. Explain that unseen details and fit are estimates. If generation is unavailable, disclose that limitation and offer a product board. Never label a board as a generated try-on.
 
-## When asked for an empty starting project or demo
+## When asked for a starting project or demo
 
 The bundled Python 3 builder creates a working sample wardrobe with games and two demonstration looks.
 

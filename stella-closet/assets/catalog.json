@@ -1,8 +1,7 @@
 [
  {
   "id": 0,
-  "name": "蓝色玫瑰吊带裙",
-  "en": "Blue rose slip dress",
+  "name": "Blue rose slip dress",
   "slot": "D",
   "size": "M",
   "tone": [
@@ -14,8 +13,7 @@
  },
  {
   "id": 1,
-  "name": "大红斜肩褶皱上衣",
-  "en": "Red ruched one-shoulder top",
+  "name": "Red ruched one-shoulder top",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -27,8 +25,7 @@
  },
  {
   "id": 2,
-  "name": "黑色交叉针织背心",
-  "en": "Black crossover knit tank",
+  "name": "Black crossover knit tank",
   "slot": "T",
   "size": "S",
   "tone": [
@@ -40,8 +37,7 @@
  },
  {
   "id": 3,
-  "name": "暗红短袖扭结露背上衣",
-  "en": "Dark red short-sleeve twist-back top",
+  "name": "Dark red short-sleeve twist-back top",
   "slot": "T",
   "size": "M",
   "tone": [
@@ -53,8 +49,7 @@
  },
  {
   "id": 6,
-  "name": "黑色绑带收腰裙",
-  "en": "Black tie-waist dress",
+  "name": "Black tie-waist dress",
   "slot": "D",
   "size": "M",
   "tone": [
@@ -66,8 +61,7 @@
  },
  {
   "id": 7,
-  "name": "藏青翻领短上衣（打结）",
-  "en": "Navy tie-front polo crop top",
+  "name": "Navy tie-front polo crop top",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -79,8 +73,7 @@
  },
  {
   "id": 8,
-  "name": "粉色波点挂脖上衣",
-  "en": "Pink polka-dot halter top",
+  "name": "Pink polka-dot halter top",
   "slot": "T",
   "size": "S",
   "tone": [
@@ -92,8 +85,7 @@
  },
  {
   "id": 9,
-  "name": "粉色安全裤半裙",
-  "en": "Pink skort",
+  "name": "Pink skort",
   "slot": "B",
   "size": "M",
   "tone": [
@@ -105,8 +97,7 @@
  },
  {
   "id": 10,
-  "name": "咖色翻领上衣（打结）",
-  "en": "Brown tie-front polo top",
+  "name": "Brown tie-front polo top",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -118,8 +109,7 @@
  },
  {
   "id": 11,
-  "name": "酒红带胸垫吊带",
-  "en": "Burgundy padded camisole",
+  "name": "Burgundy padded camisole",
   "slot": "T",
   "size": "S",
   "tone": [
@@ -131,8 +121,7 @@
  },
  {
   "id": 15,
-  "name": "酒红短开衫",
-  "en": "Burgundy cropped cardigan",
+  "name": "Burgundy cropped cardigan",
   "slot": "outer",
   "size": "M",
   "tone": [
@@ -144,8 +133,7 @@
  },
  {
   "id": 16,
-  "name": "粉色翻领上衣（打结）",
-  "en": "Pink tie-front polo",
+  "name": "Pink tie-front polo",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -157,8 +145,7 @@
  },
  {
   "id": 18,
-  "name": "藏青常规版长裙",
-  "en": "Navy maxi dress (regular)",
+  "name": "Navy maxi dress (regular)",
   "slot": "D",
   "size": "M",
   "tone": [
@@ -170,8 +157,7 @@
  },
  {
   "id": 21,
-  "name": "红紫渐变斜腰长裙",
-  "en": "Sunset asymmetric maxi skirt",
+  "name": "Sunset asymmetric maxi skirt",
   "slot": "B",
   "size": "M",
   "tone": [
@@ -183,8 +169,7 @@
  },
  {
   "id": 23,
-  "name": "浅花灰翻边短裤",
-  "en": "Heather gray cuffed shorts",
+  "name": "Heather gray cuffed shorts",
   "slot": "B",
   "size": "S",
   "tone": [
@@ -196,8 +181,7 @@
  },
  {
   "id": 26,
-  "name": "灰色小个子连衣裙",
-  "en": "Gray petite dress",
+  "name": "Gray petite dress",
   "slot": "D",
   "size": "S",
   "tone": [
@@ -209,8 +193,7 @@
  },
  {
   "id": 27,
-  "name": "红色宽肩带芭蕾伞裙",
-  "en": "Red wide-strap skater dress",
+  "name": "Red wide-strap skater dress",
   "slot": "D",
   "size": "M",
   "tone": [
@@ -222,8 +205,7 @@
  },
  {
   "id": 28,
-  "name": "红色高腰短裙",
-  "en": "Red high-waisted mini skirt",
+  "name": "Red high-waisted mini skirt",
   "slot": "B",
   "size": "L",
   "tone": [
@@ -235,8 +217,7 @@
  },
  {
   "id": 29,
-  "name": "游鲤繁花立领盘扣上衣",
-  "en": "Koi and blossom Mandarin collar top",
+  "name": "Koi and blossom Mandarin collar top",
   "slot": "T",
   "size": "S",
   "tone": [
@@ -248,8 +229,7 @@
  },
  {
   "id": 30,
-  "name": "黑色修身长裤",
-  "en": "Slim black pants",
+  "name": "Slim black pants",
   "slot": "B",
   "size": "M",
   "tone": [
@@ -261,8 +241,7 @@
  },
  {
   "id": 31,
-  "name": "酒红缎面长裙",
-  "en": "Burgundy satin maxi skirt",
+  "name": "Burgundy satin maxi skirt",
   "slot": "B",
   "size": "L",
   "tone": [
@@ -274,8 +253,7 @@
  },
  {
   "id": 32,
-  "name": "酒红高领无袖连衣裙",
-  "en": "Sleeveless burgundy high-neck dress",
+  "name": "Sleeveless burgundy high-neck dress",
   "slot": "D",
   "size": "S",
   "tone": [
@@ -287,8 +265,7 @@
  },
  {
   "id": 33,
-  "name": "黑色拖地喇叭裤",
-  "en": "Black flared trousers",
+  "name": "Black flared trousers",
   "slot": "B",
   "size": "M",
   "tone": [
@@ -300,8 +277,7 @@
  },
  {
   "id": 34,
-  "name": "红色单肩镂空长裙",
-  "en": "Red one-shoulder cutout maxi dress",
+  "name": "Red one-shoulder cutout maxi dress",
   "slot": "D",
   "size": "L",
   "tone": [
@@ -313,8 +289,7 @@
  },
  {
   "id": 35,
-  "name": "车厘子红工字背瑜伽背心",
-  "en": "Cherry red racerback yoga tank",
+  "name": "Cherry red racerback yoga tank",
   "slot": "T",
   "size": "S",
   "tone": [
@@ -326,8 +301,7 @@
  },
  {
   "id": 36,
-  "name": "车厘子红微喇瑜伽长裤",
-  "en": "Cherry red bootcut yoga pants",
+  "name": "Cherry red bootcut yoga pants",
   "slot": "B",
   "size": "M",
   "tone": [
@@ -339,8 +313,7 @@
  },
  {
   "id": 37,
-  "name": "金色手镯",
-  "en": "Gold bangles",
+  "name": "Gold bangles",
   "slot": "W",
   "size": "L",
   "tone": [
@@ -352,8 +325,7 @@
  },
  {
   "id": 38,
-  "name": "黑色运动手表",
-  "en": "Black sports watch",
+  "name": "Black sports watch",
   "slot": "W",
   "size": "S",
   "tone": [
@@ -365,8 +337,7 @@
  },
  {
   "id": 40,
-  "name": "暗粉玫瑰金丝薄纱上衣",
-  "en": "Dusty rose metallic mesh top",
+  "name": "Dusty rose metallic mesh top",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -378,8 +349,7 @@
  },
  {
   "id": 41,
-  "name": "蓝色交叉腰微喇牛仔裤",
-  "en": "Blue crossover-waist bootcut jeans",
+  "name": "Blue crossover-waist bootcut jeans",
   "slot": "B",
   "size": "S",
   "tone": [
@@ -391,8 +361,7 @@
  },
  {
   "id": 42,
-  "name": "肉桂粉短开衫",
-  "en": "Cinnamon pink cropped cardigan",
+  "name": "Cinnamon pink cropped cardigan",
   "slot": "outer",
   "size": "M",
   "tone": [
@@ -404,8 +373,7 @@
  },
  {
   "id": 43,
-  "name": "粉色包身针织连衣裙",
-  "en": "Fitted pink rib-knit dress",
+  "name": "Fitted pink rib-knit dress",
   "slot": "D",
   "size": "L",
   "tone": [
@@ -417,8 +385,7 @@
  },
  {
   "id": 44,
-  "name": "深酒红百褶短裙",
-  "en": "Burgundy pleated mini skirt",
+  "name": "Burgundy pleated mini skirt",
   "slot": "B",
   "size": "S",
   "tone": [
@@ -430,8 +397,7 @@
  },
  {
   "id": 45,
-  "name": "曜石黑皮感缎面长裤",
-  "en": "Obsidian leather-look satin trousers",
+  "name": "Obsidian leather-look satin trousers",
   "slot": "B",
   "size": "M",
   "tone": [
@@ -443,8 +409,7 @@
  },
  {
   "id": 46,
-  "name": "深紫色无袖短上衣",
-  "en": "Deep plum sleeveless crop top",
+  "name": "Deep plum sleeveless crop top",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -456,8 +421,7 @@
  },
  {
   "id": 47,
-  "name": "黑色无袖短上衣",
-  "en": "Black sleeveless crop top",
+  "name": "Black sleeveless crop top",
   "slot": "T",
   "size": "S",
   "tone": [
@@ -469,8 +433,7 @@
  },
  {
   "id": 48,
-  "name": "深蓝牛仔裤",
-  "en": "Indigo jeans",
+  "name": "Indigo jeans",
   "slot": "B",
   "size": "M",
   "tone": [
@@ -482,8 +445,7 @@
  },
  {
   "id": 49,
-  "name": "酒红法式满钻挂脖长裙",
-  "en": "Burgundy all-over crystal halter gown",
+  "name": "Burgundy all-over crystal halter gown",
   "slot": "D",
   "size": "L",
   "tone": [
@@ -495,8 +457,7 @@
  },
  {
   "id": 50,
-  "name": "黑色玫瑰刺绣网纱短裙",
-  "en": "Black mesh rose mini dress",
+  "name": "Black mesh rose mini dress",
   "slot": "D",
   "size": "S",
   "tone": [
@@ -508,8 +469,7 @@
  },
  {
   "id": 51,
-  "name": "原牛 V 腰微喇牛仔裤",
-  "en": "Raw denim V-waist flares",
+  "name": "Raw denim V-waist flares",
   "slot": "B",
   "size": "M",
   "tone": [
@@ -521,8 +481,7 @@
  },
  {
   "id": 52,
-  "name": "粉紫色吊带背心",
-  "en": "Lilac pink cami",
+  "name": "Lilac pink cami",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -534,8 +493,7 @@
  },
  {
   "id": 53,
-  "name": "正红色短袖上衣",
-  "en": "Red scoop-neck tee",
+  "name": "Red scoop-neck tee",
   "slot": "T",
   "size": "S",
   "tone": [
@@ -547,8 +505,7 @@
  },
  {
   "id": 54,
-  "name": "自由旅者黑色阔腿套装",
-  "en": "Free Traveler wide-leg look",
+  "name": "Free Traveler wide-leg look",
   "slot": "D",
   "size": "M",
   "tone": [
@@ -560,8 +517,7 @@
  },
  {
   "id": 55,
-  "name": "正红色抹胸",
-  "en": "Red tube top",
+  "name": "Red tube top",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -573,8 +529,7 @@
  },
  {
   "id": 56,
-  "name": "黑色抹胸",
-  "en": "Black tube top",
+  "name": "Black tube top",
   "slot": "T",
   "size": "S",
   "tone": [
@@ -586,8 +541,7 @@
  },
  {
   "id": 57,
-  "name": "白色交叉挂脖短上衣",
-  "en": "White crossover halter crop top",
+  "name": "White crossover halter crop top",
   "slot": "T",
   "size": "M",
   "tone": [
@@ -599,8 +553,7 @@
  },
  {
   "id": 58,
-  "name": "红紫渐变扭绳泳衣上装",
-  "en": "Sunset rope-strap swim top",
+  "name": "Sunset rope-strap swim top",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -612,8 +565,7 @@
  },
  {
   "id": 59,
-  "name": "摩卡棕修身腰带短袖",
-  "en": "Fitted belted mocha tee",
+  "name": "Fitted belted mocha tee",
   "slot": "T",
   "size": "S",
   "tone": [
@@ -625,8 +577,7 @@
  },
  {
   "id": 60,
-  "name": "白灰色高腰长裤",
-  "en": "Pearl grey trousers",
+  "name": "Pearl grey trousers",
   "slot": "B",
   "size": "M",
   "tone": [
@@ -638,8 +589,7 @@
  },
  {
   "id": 61,
-  "name": "黑色蕾丝边披肩",
-  "en": "Black lace-trim shrug",
+  "name": "Black lace-trim shrug",
   "slot": "outer",
   "size": "L",
   "tone": [
@@ -651,8 +601,7 @@
  },
  {
   "id": 62,
-  "name": "黑色醋酸缎面长裙",
-  "en": "Black acetate satin maxi skirt",
+  "name": "Black acetate satin maxi skirt",
   "slot": "B",
   "size": "S",
   "tone": [
@@ -664,8 +613,7 @@
  },
  {
   "id": 63,
-  "name": "白色鱼骨吊带上衣",
-  "en": "White corset cami",
+  "name": "White corset cami",
   "slot": "T",
   "size": "M",
   "tone": [
@@ -677,8 +625,7 @@
  },
  {
   "id": 64,
-  "name": "酒红色拉链连帽外套",
-  "en": "Wine zip hoodie",
+  "name": "Wine zip hoodie",
   "slot": "outer",
   "size": "L",
   "tone": [
@@ -690,8 +637,7 @@
  },
  {
   "id": 65,
-  "name": "孔雀蓝吊带长裙",
-  "en": "Peacock blue maxi dress",
+  "name": "Peacock blue maxi dress",
   "slot": "D",
   "size": "S",
   "tone": [
@@ -703,8 +649,7 @@
  },
  {
   "id": 66,
-  "name": "酒红色圆领微摆长裙",
-  "en": "Wine crew-neck maxi dress",
+  "name": "Wine crew-neck maxi dress",
   "slot": "D",
   "size": "M",
   "tone": [
@@ -716,8 +661,7 @@
  },
  {
   "id": 67,
-  "name": "孔雀蓝短开衫",
-  "en": "Peacock blue cardigan",
+  "name": "Peacock blue cardigan",
   "slot": "outer",
   "size": "L",
   "tone": [
@@ -729,8 +673,7 @@
  },
  {
   "id": 68,
-  "name": "热烈红短开衫",
-  "en": "Scarlet cardigan",
+  "name": "Scarlet cardigan",
   "slot": "outer",
   "size": "S",
   "tone": [
@@ -742,8 +685,7 @@
  },
  {
   "id": 69,
-  "name": "黑色修身腰带短袖",
-  "en": "Black belted tee",
+  "name": "Black belted tee",
   "slot": "T",
   "size": "M",
   "tone": [
@@ -755,8 +697,7 @@
  },
  {
   "id": 70,
-  "name": "粉色一字肩针织衫",
-  "en": "Pink off-shoulder knit top",
+  "name": "Pink off-shoulder knit top",
   "slot": "T",
   "size": "L",
   "tone": [
@@ -768,8 +709,7 @@
  },
  {
   "id": 71,
-  "name": "白色一字肩连衣裙",
-  "en": "White off-shoulder midi dress",
+  "name": "White off-shoulder midi dress",
   "slot": "D",
   "size": "S",
   "tone": [

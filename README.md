@@ -1,41 +1,43 @@
 # Stella Closet
 
-Build a virtual wardrobe in English or Chinese. Try an outfit, plan what to wear and play five styling games. The viewer runs offline in one HTML file. Generating new views requires an image-capable Codex session.
+Turn a photo of yourself and clothing product images into an English wardrobe you can open offline. Switch between front, side and back views, save outfits, plan your week and play five styling games.
 
 **[Open the app](https://stella5166.github.io/stella-closet/)** · **[Download the offline app](https://github.com/Stella5166/stella-closet/releases/latest/download/Stella-Closet.html)** · **[Make your own repository](https://github.com/Stella5166/stella-closet/generate)** · **[Get the Codex skill](https://github.com/Stella5166/stella-closet/releases/latest/download/stella-closet.zip)**
 
-## AI try-on · 一张照片试穿
+## Try it first
 
-[Open the male model demo](https://stella5166.github.io/stella-closet/?model=man&v=1.1.0) and switch between Front, Side and Back.
+[Open the male model demo](https://stella5166.github.io/stella-closet/?model=man&v=1.2.0). Tap **Front**, **Side** and **Back**. The [main demo](https://stella5166.github.io/stella-closet/?v=1.2.0) opens with a different model. Both work without installing anything.
 
-Install the skill as described below. Attach one photo of yourself and product photos directly in Codex. A full-length photo helps. You can also request a male or female sample model. Try this prompt
+## Make your own wardrobe
 
-> $stella-closet 用我上传的人物照和商品图生成正面、侧面、背面试穿图，做成可以离线打开的中文衣橱。
+You need Codex with image generation and Python 3 available in its workspace. No coding or separate API key is required for this workflow.
 
-Alternatively open **AI try-on** in the app, choose a model and a product or current outfit, then attach the downloaded request to Codex. The site keeps photos local. The request contains your images and sharing it with Codex sends them for processing. Keep it private. Generated views approximate fit and hidden details. The skill packages each requested outfit. New combinations need a new generation.
+1. [Download the Skill ZIP](https://github.com/Stella5166/stella-closet/releases/latest/download/stella-closet.zip). Unzip it and put the **stella-closet** folder inside **.agents/skills** in your home directory. The [Codex skill path](https://developers.openai.com/codex/skills/) should end in `.agents/skills/stella-closet/SKILL.md`.
+2. Start a new Codex session. Attach one clear photo of yourself, ideally full length, and a product image for each garment. Use JPEG, PNG or WebP. You can skip the personal photo and ask for a sample male or female model.
+3. Paste this request.
 
-## Make it yours
+> $stella-closet Use my photo and the attached product images to create a business outfit. Generate front, side and back views and give me the finished offline HTML file.
 
-1. Open the app. Use the top-right menu to switch languages or choose **Add piece**.
-2. Pick an outfit. Optionally choose **Add outfit views** to attach your own front, side and back photos.
-3. Enter a name in the menu and choose **Download closet**. Open that file in a browser. Download again after adding photos, before you refresh.
+4. Download the HTML file Codex returns and open it in a browser. To try another outfit, attach the new products in the same conversation and ask Codex to reuse the original photo.
 
-The starter includes 58 available pieces and three awaiting review. Sizes are examples. The opening teal outfit includes three AI-generated garment views. Other combinations use the actual item thumbnails until you provide matching views or a layered pack. Use Undo to revisit the previous look.
+The Skill creates views for the requested combinations. Other combinations show a product board until you generate their views. Fit and hidden details are estimates.
 
-**Privacy.** The app processes images on your device. Anyone who receives your downloaded HTML can see all embedded photos. Keep that copy private. Saved looks, favorites, wear history and game progress use browser storage and do not transfer with the exported file.
+## Start from the app instead
+
+Open the top-right menu and choose **AI try-on**. Select a photo or sample model, upload one product or select **Current outfit**, then choose **Download try-on request**. Attach `stella-tryon.json` to Codex and ask `$stella-closet` to build it. The website prepares the request locally. Codex generates the images.
+
+**Privacy** — The request contains photos. Sending it to Codex shares them for processing. The HTML includes garment images and generated likenesses. Keep both files private. Use only photos you have permission to use.
+
+## Customize your copy
+
+Use **Add piece** to expand the catalog or **Add outfit views** if you already have three photos. Choose **Download closet** before refreshing to keep added images. Saved looks, favorites, wear history and game progress stay in the original browser.
 
 ## What to try
 
 - Tap **Today** for outfit ideas, then try **Shuffle** with warm or cool colors.
 - Save a combination, open **Outfits** and log it with **Wear today**. On mobile, look under **More**.
 - Play **Style spin**, **Style duel**, **Match the look**, **Bali daily** or **One piece, three looks**.
-- Try zoom, undo, sound, reduced motion, favorites, size filters and bilingual search.
-
-## Use with Codex
-
-Unzip the skill into `~/.codex/skills/` so that `stella-closet/SKILL.md` is directly inside the skills directory. Start a new session and ask
-
-> Use $stella-closet to make a Chinese wardrobe called Weekend Studio and give me the offline HTML.
+- Try zoom, undo, sound, reduced motion, favorites, size filters and search.
 
 ## Develop
 

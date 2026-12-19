@@ -42,9 +42,8 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
     for fn in ['duel','recreate','daily','chooseAnchor','todayStyle','shuffleLook','filters','menu']:
         ev('()=>{dlg.close();'+fn+'()}')
         assert ev('dlg.open && !!dlg.querySelector("button")')
-    ev('()=>{dlg.close();switchLanguage()}')
-    assert ev('!english')
-    ev('()=>{switchLanguage();menu()}')
+        assert ev("document.documentElement.lang==='en' && !document.querySelector('[onclick*=switchLanguage]')")
+    assert 'AI try-on' in p.locator('dialog').inner_text()
     p.locator('[onclick="addPiece()"]').click()
     p.locator('#filePiece').set_input_files('stella-closet/assets/logo.png')
     p.locator('#pieceName').fill('Test shirt')
@@ -74,9 +73,9 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
     (path/'test.webp').write_bytes(base64.b64decode(json.loads(Path('stella-closet/assets/pictures.json').read_text())['63']))
     pack=path/'pack.json'
     pack.write_text(json.dumps({'base':'base.png','start':[63],'pieces':[{'id':63,'views':['test.webp']*3}]}))
-    subprocess.run([sys.executable,'stella-closet/scripts/build.py','--pack',str(pack),'--out',str(path/'test.html'),'--lang','zh'],check=True)
+    subprocess.run([sys.executable,'stella-closet/scripts/build.py','--pack',str(pack),'--out',str(path/'test.html'),'--lang','en'],check=True)
     x=page(path/'test.html')
-    assert x.evaluate('!english&&hasViews()&&[0,1,2].every(v=>picture(v).includes("data-layer"))')
+    assert x.evaluate('hasViews()&&[0,1,2].every(v=>picture(v).includes("data-layer"))')
     assert not errors,errors
-    print("Calendar, save, spin, games, filters, language, upload, standalone export, 61 images and layered pack passed.")
+    print("Calendar, save, spin, games, filters, English menu, upload, standalone export, 61 images and layered pack passed.")
     b.close()

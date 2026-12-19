@@ -1,6 +1,6 @@
 # Anatomy of the closet
 
-The builder inlines the template, artwork, translations, font and code. Browser code reads the wardrobe JSON, installs sparse item IDs and then runs the closet renderer. The initial outfit uses 63, 33 and 67. Storage is per browser and origin. Export embeds the catalog, added photos, current outfit, title and language with a new storage key. Calendar, game progress, favorites and saved combinations stay in the original browser. File URL persistence varies by browser.
+The builder inlines the template, artwork, font and code. Browser code reads the wardrobe JSON, installs sparse item IDs and then runs the closet renderer. The initial outfit uses 63, 33 and 67. Storage is per browser and origin. Export embeds the catalog, added photos, current outfit, title and language with a new storage key. Calendar, game progress, favorites and saved combinations stay in the original browser. File URL persistence varies by browser.
 
 ## Personalization
 
@@ -18,7 +18,7 @@ A minimal private pack uses paths relative to the JSON file.
 {
   "start": [72, 33],
   "pieces": [
-    {"id":72, "name":"蓝色衬衫", "en":"Blue shirt", "slot":"T", "size":"M", "picture":"shirt.webp"}
+    {"id":72, "name":"Blue shirt", "slot":"T", "size":"M", "picture":"shirt.webp"}
   ]
 }
 ```
@@ -35,7 +35,7 @@ Packs extend or override the catalog. Keep existing slots stable. New IDs start 
 ## Behavior and extension points
 
 - assets/catalog.json carries stable IDs, categories, review flags and HSL-like color samples. tone contains hue, lightness and RGB channel spread. assets/pictures.json maps IDs to base64 WebP thumbnails. The three review entries are staged candidates.
-- assets/studio.js handles imports, local export, board rendering and custom views. assets/closet.js owns pick, render, preview, angleControls, filters, local storage, bilingual text, gestures, animation and sound. The browser requires interaction before sound. Reduced motion is respected.
+- assets/studio.js handles imports, local export, board rendering and custom views. assets/closet.js owns pick, render, preview, angleControls, filters, local storage, English labels, gestures, animation and sound. The browser requires interaction before sound. Reduced motion is respected.
 - Keep slot rules and color choices aligned when replacing sample items. Daily suggestions use dailyCloset, extraPants and recent wear history. Shuffle uses curated palettes. Update briefs, startRoll pools, match and duel candidates when changing IDs. A lock excludes that slot from rerolling. Three-look collections require different partners.
-- assets/body.html and closet.css define the responsive shell. The stage renders on each visual change. The rack reuses tiles on simple selection changes. The mobile menu holds secondary actions. Keep English and Chinese labels in sync.
+- assets/body.html and closet.css define the responsive shell. The stage renders on each visual change. The rack reuses tiles on simple selection changes. The mobile menu holds secondary actions. Use English for all controls and accessible labels.
 - A local creator can prepare order or photo candidates offline, assign review flags and populate the pack. Account access, purchase scraping, automatic image segmentation, social publishing and transfer to a phone are outside the app. For social demos, start fully dressed and use recorded taps, then show the available fixed angles. GIF and Apple Live Photo require separate export workflows.

@@ -24,7 +24,7 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as w:
             renders.add(p.locator('#stage .aiView').screenshot())
         assert len(renders)==3
     views()
-    p.goto(url+'?lang=zh')
+    p.goto(url+'?lang=en')
     p.locator('#profile').tap()
     p.locator('.tryActions button').last.tap()
     assert p.evaluate('look.join()==="4"')
@@ -47,7 +47,7 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as w:
     job=t/'work'
     (job/'sheet.png').write_bytes((assets/'mens.png').read_bytes())
     plan=json.loads((job/'plan.json').read_text())
-    plan['products'][0].update(name='绿色上衣',en='Green polo')
+    plan['products'][0].update(name='Green polo')
     plan['looks']=[{'products':[0],'sheet':'sheet.png'}]
     (job/'plan.json').write_text(json.dumps(plan))
     subprocess.run(tool+['build',str(job/'plan.json'),'--out',str(t/'result.html')],check=True)

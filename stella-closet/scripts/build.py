@@ -37,7 +37,7 @@ def build(args, generated=None):
             if type(i)!=int or (i not in pieces and not 72<=i<=9999):
                 raise ValueError("Use an existing slot or a new ID from 72 to 9999")
             p = pieces.setdefault(i,dict(id=i, size="M",tone=[0,50,0]))
-            for key in ("name","en","slot","size","brand","note"):
+            for key in ("name","slot","size","brand","note"):
                 if key in row:
                     if key=="slot" and key in p and p[key]!=row[key]:
                         raise ValueError("Keep the existing slot for styling rules")
@@ -48,7 +48,7 @@ def build(args, generated=None):
                 if len(row["views"])!=3 or not base:
                     raise ValueError("Three transparent WebP views and a base PNG are required")
                 p["views"]=[[0,0,410,1024,image(f,"webp")] for f in row["views"]]
-            if p.get("slot") not in ("T","B","D","outer","W","G") or not all(p.get(k) for k in ("name","en","picture")):
+            if p.get("slot") not in ("T","B","D","outer","W","G") or not all(p.get(k) for k in ("name","picture")):
                 raise ValueError("Incomplete piece "+str(i))
         start=data.get("start",start)
         if not isinstance(start,list) or not all(type(i)==int and i in pieces for i in start):
@@ -56,7 +56,7 @@ def build(args, generated=None):
     sheet = encode((ASSETS/"studio.png").read_bytes()) if not args.pack else ""
     sheets={}
     if not args.pack:
-        pieces[4]=dict(id=4,name="墨绿针织短袖",en="Forest knit polo",slot="T",
+        pieces[4]=dict(id=4,name="Forest knit polo",slot="T",
                        size="M",tone=[145,20,40],mime="png",picture=encode((ASSETS/"polo.png").read_bytes()))
         sheets["4"]=encode((ASSETS/"mens.png").read_bytes())
     if generated:
@@ -65,7 +65,7 @@ def build(args, generated=None):
         sheets.update(custom)
     config=dict(sheet=sheet,sheets=sheets,id=str(uuid.uuid4()) if generated or args.pack or args.title!="Stella Closet" else "studio",
                 title=clean(args.title),lang=args.lang,start=start,base=base,
-                pieces=list(pieces.values()),strings=json.loads(read("strings.json")))
+                pieces=list(pieces.values()))
     logo=encode((ASSETS/"logo.png").read_bytes())
     payload=json.dumps(config,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c")
     html='''<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -81,7 +81,7 @@ def build(args, generated=None):
 if __name__=="__main__":
     ap=argparse.ArgumentParser()
     ap.add_argument("--title",default="Stella Closet")
-    ap.add_argument("--lang",choices=["en","zh"],default="en")
+    ap.add_argument("--lang",choices=["en"],default="en")
     ap.add_argument("--pack",type=Path)
     ap.add_argument("--out",type=Path,default=Path("my-closet.html"))
     ap.add_argument("--force",action="store_true")

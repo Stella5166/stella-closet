@@ -56,10 +56,10 @@ def compile_looks(manifest, out, lang, title):
     pieces, sheets = [], {}
     for i, row in enumerate(plan["products"],72):
         raw = read(row["file"])
-        if row["slot"] not in SLOTS or not row["name"].strip() or not row["en"].strip():
-            raise ValueError("Supply name, en and slot for each product")
+        if row["slot"] not in SLOTS or not row["name"].strip():
+            raise ValueError("Supply name and slot for each product")
         pieces.append(dict(id=i, slot=row["slot"], name=clean(row["name"]),
-                           en=clean(row["en"]), size=clean(row.get("size","—")),
+                           size=clean(row.get("size","—")),
                            picture=encode(raw), mime=kind(raw), tone=[0,50,0]))
     if not pieces or not plan["looks"]:
         raise ValueError("At least one product and one look required")
@@ -94,7 +94,7 @@ if __name__=="__main__":
     maker=cmd.add_parser("build")
     maker.add_argument("manifest",type=Path)
     maker.add_argument("--out",required=True,type=Path)
-    maker.add_argument("--lang",choices=["en","zh"],default="en")
+    maker.add_argument("--lang",choices=["en"],default="en")
     maker.add_argument("--title",default="My Closet")
     args=parser.parse_args()
     if args.action=="unpack":
